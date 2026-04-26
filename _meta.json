@@ -1,0 +1,6 @@
+{
+  "name": "Tibetan Practice Skill",
+  "version": "1.0.0",
+  "author": "XHDMY",
+  "description": "统一封装藏历/殊胜日查询与提醒输出规则（基于 tibetanpractice MCP 工具）。"
+}
